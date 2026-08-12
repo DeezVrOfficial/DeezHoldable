@@ -1,4 +1,4 @@
-# DeezHoldable ![downloads](https://img.shields.io/github/downloads/DeezVrOfficial/FortniteEmoteWheel/total)
+# DeezHoldable ![downloads](https://img.shields.io/github/downloads/DeezVrOfficial/DeezHoldable/total)
 
 ---
 
